@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    font-family: "Roboto", sans-serif;
+    /* font-weight: 300; */
+    line-height: 1.4;
+}
+.intro{
+    background-image: url(/images/img\ 1.png);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-weight: 100;
+}
+.textCon{
+    padding-top: 64px;
+    padding-left: 200px;
+}
+.lg-text{
+     font-size: 64px; 
+}
+.midCon{
+    height: 100px;
+    padding-left: 400px;
+    font-size: 20px;
+    color: white;
+    background-color: black;    
+}
+.cardCon{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+.ContactAbout{
+    display: flex;
+}
+.Contact{
+    background-color: #515603;
+    color: white;
+    padding: 50px;
+    margin-top: 30px;
+}
+.About{
+    background-color: #722300;
+    color: white;
+    padding: 50px;
+    margin-top: 30px;
+}
+.footerBar{
+    justify-items: center;
+    align-items: center;
+    background-color: black;
+}
+footer{
+    color: white;
+    font-size: 28px;
+    padding: 20px;
+}
